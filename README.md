@@ -12,6 +12,7 @@ python3 -m venv --system-site-packages venv
 ./venv/bin/pip install rknn-toolkit-lite2 onnxruntime
 
 The start command depends on the interface being monitored (eth0, eth1 or wlan0
+
 sudo ./venv/bin/python3 flipper_npu_sniffer.py -i eth0
 
 Verify output
